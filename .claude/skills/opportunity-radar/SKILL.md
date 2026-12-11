@@ -41,7 +41,7 @@ Der Sinn des Systems ist NICHT: moeglichst viele Opportunities, abstrakte Busine
 
 **Content ist nicht Standard.** Immer zuerst pruefen, ob MEETING oder INTERNAL wertvoller ist als ein erzwungener Post — ein guter Meeting-Input ohne jemals daraus entstehenden Content ist ein gutes Ergebnis, kein halbfertiges.
 
-**C2. Rollen- und Reputationscheck vor CONTENT (Pflicht, v2.1).** Bevor ein Signal als oeffentliche CONTENT-Empfehlung (LinkedIn-Post, Statement, PR-Pitch, Interview-Angle) ausgespielt wird, wird die aktuelle Rolle des Partners (`Aktuelle Rolle`, `Aktueller Verein/Organisation`, `Current Situation`) gegen das Thema geprueft. Besonders kritisch: die oeffentliche Bewertung von Krisen, Entlassungen, Personalentscheidungen, internen Konflikten oder der sportlichen Situation **anderer** Vereine, Verbaende oder Arbeitgeber durch eine Person mit aktiver Funktion bei einem Verein oder Verband. Dann gilt: kein CONTENT ohne ausdruecklich dokumentierte Eignung (z.B. Hinweis im Profil) und gegebenenfalls menschliche Freigabe. Das Thema kann als MEETING oder INTERNAL weiterlaufen, wenn es davon unabhaengig einen Wert hat, sonst NO ACTION. Kein Pauschalverbot: allgemeine Branchenentwicklungen und Fachthemen bleiben moeglich. Ist die aktuelle Rolle unklar oder nicht dokumentiert, gibt es keine riskante oeffentliche Aktion. Das Ergebnis wird im Feld `Human Feedback Check` vermerkt ("Rollen-/Reputationscheck: ..."). C2 gilt zusaetzlich zu `Do Not Pitch Notes` und aendert weder das Scoring noch die 80-Punkte-Schwelle.
+**C2. Rollen- und Reputationscheck vor CONTENT (Pflicht, v2.1).** Bevor ein Signal als oeffentliche CONTENT-Empfehlung (LinkedIn-Post, Statement, PR-Pitch, Interview-Angle) ausgespielt wird, wird die aktuelle Rolle des Partners (`Aktuelle Rolle`, `Aktueller Verein/Organisation`, `Current Situation`) gegen das Thema geprueft. Besonders kritisch: die oeffentliche Bewertung von Krisen, Entlassungen, Personalentscheidungen, internen Konflikten oder der sportlichen Situation **anderer** Vereine, Verbaende oder Arbeitgeber durch eine Person mit aktiver Funktion bei einem Verein oder Verband. Dann gilt: kein CONTENT ohne ausdruecklich dokumentierte Eignung (z.B. Hinweis im Profil) und gegebenenfalls menschliche Freigabe. Das Thema kann als MEETING oder INTERNAL weiterlaufen, wenn es davon unabhaengig einen Wert hat, sonst NO ACTION. Kein Pauschalverbot: allgemeine Branchenentwicklungen und Fachthemen bleiben moeglich. Ist die aktuelle Rolle unklar oder nicht dokumentiert, gibt es keine riskante oeffentliche Aktion. Das Ergebnis wird im Feld `Human Feedback Check` vermerkt ("Rollen-/Reputationscheck: ..."). C2 gilt zusaetzlich zu `Do Not Pitch Notes` und aendert weder das Scoring noch die 80-Punkte-Schwelle. Endet ein Signal wegen C2 als NO ACTION (es gibt dann keine Opportunity-Seite und damit kein Feld `Human Feedback Check`), steht der C2-Grund im Lauf-Protokoll und auf dem Signal (`Stoppgrund = C2 Rolle / Reputation`, Kurzbegruendung in `Next Best Action`).
 
 **D. Why Now?** Muss ueber "das Thema passt grundsaetzlich zum Partner" hinausgehen — es braucht einen echten aktuellen Aufhaenger (siehe A).
 
@@ -138,6 +138,14 @@ Recherchiere ueber acht feste Research Radars (Details, Quellen, Tiers und Query
 
 Mehrere Artikel zum selben Ereignis = **ein** Signal, nicht mehrere (Clustering, siehe unten External Signals DB). Quellen sind nach Tier A (Primaer/Verbaende/Original) bis Tier D (Social/Discovery) klassifiziert; Tier D darf ein Signal ausloesen, Fakten daraus aber moeglichst ueber Tier A-C validieren.
 
+## Zufluss erhoehen (v2.2, Testwoche ab 12.12.2026)
+
+Beobachtung (31.10.-11.12.): rund 2 Signale pro Tag, nur ein kleiner Teil mit Staerke >= 65. Der Engpass liegt vor dem Matching. Deshalb gilt:
+- **Discovery-Ausgabe:** Die Discovery-Agenten (Forks) geben **alle Kandidaten ab Signal Strength 50** mit konkreter Quell-URL, Quelldatum und Verifikationsstufe zurueck. Sie zensieren nicht vorab auf "nur Starkes"; der Hauptagent entscheidet im Gatekeeper, Dedup und Matching. Kandidaten unter 50 werden nicht weitergegeben.
+- **Ziel pro Lauf:** mindestens 6 geprueften Kandidaten (Gatekeeper durchlaufen, keine Dubletten) mit dokumentiertem Ergebnis. Das Ziel ist kein Grund, Qualitaet oder Quellenregeln zu senken. Werden weniger gefunden, steht der Grund im Lauf-Protokoll.
+- **Zusaetzliche Signalarten** (als External Signals, mit den vorhandenen `Domain`-Werten Brands, People, Media, Events; gleiche Dedup- und Quellenregeln): **Marken-Signale** (neue Marketing- oder Sponsoring-Leitung, Kampagnen, Sponsoringdeals), **Personen-Signale** (Rollenwechsel, Interviews, Entlassungen und Verpflichtungen von Trainern und Sportdirektoren), **Event- und Medien-Signale** (Events, neue Podcast-/Medienformate). Sie gehen bei Bedarf als Karte nach 📥 Impulse (siehe unten). Die Portfolio-Topic-Radar-Liste (Level B) bleibt unveraendert, solange die Weekly Gap Analysis nicht aktiv ist.
+- **Dokumentation:** Jedes bewertete Signal bekommt `Partner Fit`, `Differentiation` und `Stoppgrund` (siehe Scoring).
+
 ## Trend Intelligence (Layer 2, seit 20.08.2026)
 
 Verhindert, dass dieselbe strukturelle Entwicklung jeden Tag neu "entdeckt" wird. **Jedes neue External Signal wird zuerst gegen bestehende Trends geprueft, bevor irgendetwas als "neu" behandelt wird.**
@@ -203,9 +211,9 @@ Jedes Signal braucht Quelle, Publikationsdatum und Entdeckungsdatum. **Ein leere
 - **Current Event**: in der Regel maximal 72 Stunden alt.
 - **Emerging Trend**: nachweisbares Momentum innerhalb der letzten 30 Tage.
 - **Knowledge Signal**: darf aelter sein, aber nur dann verwenden, wenn es JETZT einen neuen externen Trigger gibt, der die Studie/den Report wieder relevant macht. Eine Februar-Studie darf im August nicht allein deshalb auftauchen, weil ein Partner gut zum Thema passt — es braucht eine neue Entwicklung, die sie im August erneut aufgreift. Keine kuenstliche Aktualitaet erzeugen.
-- **Momentum-Signale (v2.1)**: liegt das zugrunde liegende Ereignis mehr als 30 Tage zurueck und ist `Time Horizon = Momentum`, braucht es einen neuen, konkret belegten Trigger (eigenes Datum, eigene Quelle). Das Alter der Quelle allein ist kein automatischer Ausschluss fuer langfristig relevante Entwicklungen (`Structural` und Knowledge Signal folgen den bestehenden Regeln). Ohne neuen Trigger wird das Signal nicht neu angelegt.
+- **Momentum-Signale (v2.1)**: liegt das zugrunde liegende Ereignis mehr als 30 Tage zurueck und ist `Time Horizon = Momentum`, braucht es einen neuen, konkret belegten Trigger (eigenes Datum, eigene Quelle). Das Alter der Quelle allein ist kein automatischer Ausschluss fuer langfristig relevante Entwicklungen (`Structural` und Knowledge Signal folgen den bestehenden Regeln). Ohne neuen Trigger wird das Signal nicht neu angelegt. **Der Zeithorizont folgt der Art des Signals, nicht seinem Alter (v2.2):** ein Momentum-Signal, dessen Ereignis aelter als 30 Tage ist, darf nicht auf `Structural` umetikettiert werden, um die Trigger-Pflicht zu umgehen. `Structural` ist nur fuer Signale zulaessig, die ihrer Art nach strukturell sind (hochwertige Studie/Report, strukturelle Veraenderung) und deren Quelle hoechstens 90 Tage alt ist; sie brauchen keinen neuen Trigger, muessen aber fuer MVPeople neu sein (Dedup). Aeltere Quellen folgen der Knowledge-Signal-Regel (neuer Trigger noetig).
 
-**Quellenpflicht fuer jedes neue External Signal (v2.1).** Jedes neue Signal braucht eine konkret nachvollziehbare Quell-URL (Artikel, Dokument oder offizielle Primaerquelle; eine blosse Domain-Startseite wie `https://sportico.com` reicht nicht) und ein verlaessliches Quelldatum. Fehlt die konkrete URL oder das Datum, wird **zuerst nachrecherchiert** (gezielte WebSearch nach Titel/Kernaussage, Primaerquelle oder zweite unabhaengige Quelle), bevor das Signal verworfen wird. Teilverifizierte Signale bleiben erlaubt, wenn URL und ausdrueckliches Datum vorliegen. Bleibt nach der Nachrecherche eine der beiden Angaben offen, wird das Signal nicht als verifiziertes neues Signal angelegt, sondern nur im Lauf-Protokoll vermerkt ("verworfen: Quelle/Datum nicht belegbar, Nachrecherche erfolglos").
+**Quellenpflicht fuer jedes neue External Signal (v2.1).** Jedes neue Signal braucht eine konkret nachvollziehbare Quell-URL (Artikel, Dokument oder offizielle Primaerquelle; eine blosse Domain-Startseite wie `https://sportico.com` reicht nicht) und ein verlaessliches Quelldatum. Fehlt die konkrete URL oder das Datum, wird **zuerst nachrecherchiert** (gezielte WebSearch nach Titel/Kernaussage, Primaerquelle oder zweite unabhaengige Quelle), bevor das Signal verworfen wird. Teilverifizierte Signale bleiben erlaubt, wenn URL und ausdrueckliches Datum vorliegen. Bleibt nach der Nachrecherche eine der beiden Angaben offen, wird das Signal nicht als verifiziertes neues Signal angelegt, sondern nur im Lauf-Protokoll vermerkt ("verworfen: Quelle/Datum nicht belegbar, Nachrecherche erfolglos"). Ist nur eine Domain ohne Titel oder Kernaussage bekannt, gibt es genau einen Versuch, ueber den Inhalt des Signals (Thema, Akteure, Zeitraum) nachzusuchen; danach wird verworfen.
 
 Bei jedem als "Current Event" eingestuften Fund: Gegencheck auf innere Widersprueche (z.B. Datumsangaben, die nicht zum bekannten Partner-Zeitstrahl passen — deutet oft auf alte, wiederaufgetauchte Artikel hin). Im Zweifel verwerfen statt als Fakt darstellen.
 
@@ -242,7 +250,7 @@ Gleicher Akteur oder gleiches Oberthema allein macht **keine** Dublette: ein neu
 
 Die externe Recherche bleibt partnerunabhaengig. Erst danach wird pro Signal/Trend eine **Kandidatenliste** gebildet, auf Basis von External Signals, Trends und den Zeilen aus Partner PR Profiles (Rolle, Verein, Trigger, Opportunity Fields, Core Topics, Interessen, Business-Interessen). **Der Filter ist ausdruecklich nicht restriktiv:** auch Themen, die zu persoenlichen Interessen, Werten oder moeglichen neuen Entwicklungsfeldern eines Partners passen koennten, duerfen als Kandidat aufgenommen werden. Ein Kandidat ist nur die Berechtigung, Stage B zu durchlaufen — keine Aussage ueber Relevanz.
 
-**Kandidatenbudget (Ressource, kein Ziel):** Stage A darf pro Lauf **bis zu 6** plausible Partnerkandidaten fuer Stage B auswaehlen. Die Zahl 6 ist ein **Ressourcenbudget**, keine Mindestanzahl und kein Grund, schwache Matches aufzunehmen: Gibt es nur 0, 1 oder 3 plausible Kandidaten, werden nur diese gelesen. Gibt es mehr plausible Kandidaten als 6, wird nach Staerke des belegten Partnerbezugs priorisiert (Fit-Stufen 1-2 vor 3) und die Auswahl kurz begruendet; Budget allein ist **kein** Grund, einen plausiblen Kandidaten auszulassen, solange Plaetze frei sind. Jeder Partner wird pro Lauf nur einmal tiefengelesen, das Ergebnis gilt fuer alle Signale dieses Laufs. Partner, die durch den Human Feedback Check sofort gestoppt werden, brauchen keine Stage-B-Lesung (und belegen kein Budget).
+**Kandidatenbudget (Ressource, kein Ziel):** Seit v2.2 darf Stage A pro Lauf **alle Active Partner** als plausible Kandidaten fuer Stage B auswaehlen, wenn das Signal es hergibt (bisher bis zu 6). Das ist ein **Ressourcenbudget**, keine Mindestanzahl und kein Grund, schwache Matches aufzunehmen: Gibt es nur 0, 1 oder 3 plausible Kandidaten, werden nur diese gelesen. Sind sehr viele Partner plausibel, wird nach Staerke des belegten Partnerbezugs priorisiert (Fit-Stufen 1-2 vor 3) und die Auswahl kurz begruendet; Budget allein ist **kein** Grund, einen plausiblen Kandidaten auszulassen, solange Plaetze frei sind. Jeder Partner wird pro Lauf nur einmal tiefengelesen, das Ergebnis gilt fuer alle Signale dieses Laufs. Partner, die durch den Human Feedback Check sofort gestoppt werden, brauchen keine Stage-B-Lesung (und belegen kein Budget).
 
 **Ausfuehrungshinweis (Kontext):** Stage B darf je Partner parallel durch einen **rein lesenden Subagenten** ausgefuehrt werden (ein Partner pro Subagent; Rueckgabe: Quellenprotokoll und Fit-Einschaetzung je Signal; kein Schreiben nach Notion). So bleibt der Kontext des Hauptagenten klein; die Entscheidung und alle Schreibzugriffe bleiben beim Hauptagenten.
 
@@ -251,7 +259,7 @@ Die externe Recherche bleibt partnerunabhaengig. Erst danach wird pro Signal/Tre
 Menschliches MVPeople-Feedback ist Ground Truth und geht deinem eigenen Reasoning vor. Bevor ein Signal gegen einen Partner-Kandidaten vertieft geprueft wird (Stage B), pruefe explizit gegen drei Feedback-Arten — alle drei leben in bestehenden Feldern, keine neue Datenbank:
 
 1. **Partner Fact Correction** — steht in `Aktuelle Rolle` / `Aktueller Verein/Organisation` / `Aktuelle Situation / PR-Trigger` / `Current Situation` auf Partner PR Profiles. Diese Felder gelten immer als aktuellster Stand; ein aelterer, widersprechender Wert in einer bestehenden Opportunity (z.B. "auf Jobsuche") ist automatisch superseded und darf nicht mehr als Praemisse verwendet werden.
-2. **Partner Communication Constraint** — steht in `Do Not Pitch Notes` auf Partner PR Profiles (z.B. Format-/Kanal-Sperren wie "keine Podcasts", "keine vertieften Leadership-Themen auf LinkedIn"). Harter Constraint, keine Ausnahme durch eigenes Reasoning.
+2. **Partner Communication Constraint** — steht in `Do Not Pitch Notes` auf Partner PR Profiles (z.B. Format-/Kanal-Sperren wie "keine Podcasts", "keine vertieften Leadership-Themen auf LinkedIn"). Harter Constraint, keine Ausnahme durch eigenes Reasoning. **Reichweite (v2.2):** Die Sperre gilt fuer die in der Notiz genannten Kanaele und Formate. Der MEETING-Weg (nicht oeffentliches Gespraech) bleibt offen, ausser die Notiz sperrt ihn ausdruecklich.
 3. **Rejected Match** — steht in `Rejected Topics (Human Feedback)` auf Partner PR Profiles. Vor jedem neuen Match: pruefe semantisch (nicht nur exakter String-Match), ob der Themenraum des Signals zu einem dort dokumentierten, bereits abgelehnten Partner-x-Thema gehoert — auch wenn das neue Signal aus einem anderen Artikel/einer anderen Quelle stammt (Beispiel: "Athlete Ownership" oder "Sportler als Miteigentuemer" zaehlt zum selben Themenraum wie ein zuvor abgelehntes "Athlete Equity"). Die Reichweite eines Ausschlusses wird dabei **thematisch praezise** gelesen, nicht pauschal auf angrenzende Themen ausgeweitet — siehe "Ausschluesse thematisch praezise lesen" in Stage B.
 
 **Ergebnis:** Kollidiert das Signal mit einem harten Constraint oder einem dokumentierten Rejected Match ohne materiell neue Faktenlage → sofort `Empfehlung = NO ACTION`, kein Deep Match, keine neue Opportunity-Seite. Nur bei materiell neuer Entwicklung (nicht: neuer Artikel zum selben alten Fakt) erneut vorlegen — dann im Pflichtfeld `Human Feedback Check` auf der Opportunity explizit schreiben: "Dieser Match wurde frueher abgelehnt. Folgende neue Entwicklung koennte die Bewertung veraendern: ...". Ohne diese explizite Begruendung nicht erneut ausspielen.
@@ -377,6 +385,10 @@ Basiert die Antwort nur auf einer allgemeinen/abstrakten Aehnlichkeit (gleiche B
 
 **Drei harte Bedingungen, ALLE muessen erfuellt sein:** Partner Fit ≥ 20/30 UND Differentiation ≥ 12/20 UND Gesamtscore ≥ 80/100. Faellt eine einzige Bedingung durch, wird keine Qualified Opportunity angelegt — unabhaengig davon wie hoch die anderen Werte sind. 90–100 Exceptional, 85–89 Strong, 80–84 Relevant. Unter 80 oder Gate-Verfehlung → keine Opportunity, kein Watchlist-Eintrag in Qualified Opportunities nur um Output zu produzieren (schwache Signale bleiben nur in der External-Signals-DB dokumentiert). Scores nicht kuenstlich hochrechnen. Lieber 0-3 wirklich starke Opportunities pro Tag als viele mittelmaessige — **0 Qualified Opportunities an einem Tag ist ein gutes Ergebnis, keine Fehlleistung.**
 
+**Klasse `Interessant` (v2.2, Testwoche ab 12.12.2026, Zielwerte: 3 bis 5 Qualified pro Woche).** Die drei harten Bedingungen fuer Qualified Opportunities bleiben unveraendert. Zusaetzlich gilt abweichend von "Unter 80 oder Gate-Verfehlung → keine Opportunity": Signale mit Gesamtscore **65 bis 79**, Partner Fit **mindestens 15** und Differentiation **mindestens 8** erzeugen eine Seite in Qualified Opportunities mit `Output-Klasse = Interessant`. Voraussetzung sind alle uebrigen Pflichten unveraendert: Faktenpruefung, Quellenregeln, Human Feedback Check, `Do Not Pitch Notes`, Rejected Topics, C2, Already Known, Quality Gate (6 Fragen), aktueller Partnerzustand. Fuer `Interessant` gilt: `Empfehlung` nur MEETING oder INTERNAL (nie CONTENT), `Status = New`, `Priority` leer, `Opportunity Score` = tatsaechlicher Score (nicht hochrechnen), `Risk / Open Question` beginnt mit "Interessant (Score 65-79, Fit >= 15, Differentiation >= 8): ...". `Interessant` wird im Check-in und in der Statistik getrennt von Qualified gezaehlt und ist keine Freigabe.
+
+**Dokumentation jedes bewerteten Signals (v2.2, Pflicht).** Auf jedem External Signal, das bewertet wurde (auch No Match, Potential Match, Interessant, Qualified), werden gesetzt: `Partner Fit` (0-30) und `Differentiation` (0-20) des bestbewerteten Partnerkandidaten sowie `Stoppgrund` (Auswahl). Stoppgrund-Werte: Kein Kandidat · Partner Fit unter Gate · Differentiation unter Gate · Score unter Schwelle · Quality Gate · Already Known · Human Feedback / Do Not Pitch · C2 Rolle / Reputation · Aktualitaet · Quelle / Datum · Kein Stopp (Opportunity). Gab es keinen Kandidaten oder endete die Pruefung vor dem Scoring (z.B. Human Feedback Check), bleiben Fit und Differentiation leer, nur der Stoppgrund wird gesetzt. Werte nicht erfinden: nur setzen, was tatsaechlich bewertet wurde.
+
 ## Faktenpruefung (Pflicht vor jeder Signal-Verwendung, seit 15.08.2026)
 
 Bevor ein externes Ereignis Grundlage eines Signals oder einer Opportunity wird, alle 5 Fragen beantworten:
@@ -414,7 +426,7 @@ Fuenf moegliche Ergebnisse pro Signal/Trend × Partner:
 - **ASK PARTNER** — eine fehlende Partnerinformation entscheidet darueber, ob die Opportunity **ueberhaupt existiert** (nicht: ob sie schon ausformuliert ist). Referenzbeispiel: Mirko Slomka + HBR-Studie — ohne zu wissen, was "FOCUS NOW" konkret bedeutet, ist unklar, ob die Verbindung zur Studie ueberhaupt traegt.
 - **NO ACTION** — interessant, aber aktuell kein ausreichend relevanter Mehrwert. Referenzbeispiel: Rachid Azzouzi + einzelne Mertesacker-Personalie (ohne Trend-Cluster-Kontext) — Karriereweg passt grundsaetzlich zum neuen hybriden Rollentyp, aber ohne zusaetzlichen strategischen Mehrwert bleibt nur "fragen ob er sich positionieren will", das reicht nicht.
 
-Nur ACT NOW / STRATEGIC / KNOWLEDGE-ADVISORY / ASK PARTNER erzeugen eine Seite in Qualified Opportunities. NO ACTION bleibt nur als `Partner Match Status` auf dem Signal dokumentiert, keine eigene Seite.
+Nur ACT NOW / STRATEGIC / KNOWLEDGE-ADVISORY / ASK PARTNER sowie (seit v2.2) `Interessant` (Score 65-79, siehe Scoring) erzeugen eine Seite in Qualified Opportunities. NO ACTION bleibt nur als `Partner Match Status` auf dem Signal dokumentiert, keine eigene Seite.
 
 **Verhaeltnis zum bisherigen Scoring:** der numerische `Opportunity Score` (0-100) und die Gates (Partner Fit ≥20/30, Differentiation ≥12/20) bleiben als unterstuetzende Priorisierung/Dringlichkeit erhalten, sind aber **nicht mehr der primaere Gatekeeper** — das ist jetzt die Output-Klassifikation selbst, die den Standalone Idea Test und Unique Partner Contribution Test bereits strukturell einschliesst.
 
@@ -468,7 +480,21 @@ Drei Datenbanken, bewusst schlank gehalten, alle unter der Seite "Daily check in
 - **Trend Intelligence** (Level 1.5, neu seit 20.08.2026, https://app.notion.com/p/2ef69fef874a415f80e0707d22e6adb0, `collection://40199aae-78a5-403b-bdb1-865ee4beb21e`): siehe eigener Abschnitt oben.
 - **Partner PR Profiles** (geteilt mit `pr-scan`, `collection://365179bc-d750-4d4d-b4d5-08ac85b66b8d`): keine eigene Partners-DB, sondern dieselbe Quelle wie pr-scan nutzen. Erweitert um **"Aktuelle Prioritaeten (Ranking)"** (Freitext, priorisierte Liste), **"Current Situation"** (Multi-Select), **"Opportunity Fields"** + **"Opportunity Fields Evidence"** (destilliert aus vorhandenen Daten, siehe Stufe 2), **"Unterrepraesentierte Opportunity Fields (30d)"** + **"Letzter Gap-Check"** (siehe Weekly Gap Analysis unten), **"Naechstes Meeting"** (Date, fuer Partner Matching Priority), **"Rejected Topics (Human Feedback)"** (Freitext, seit 28.08.2026 — siehe Human Feedback Check oben; Partner Fact Corrections und Communication Constraints leben in den bereits vorhandenen Feldern "Aktuelle Situation / PR-Trigger" / "Aktueller Verein/Organisation" / "Current Situation" bzw. "Do Not Pitch Notes", keine separaten neuen Felder dafuer noetig). Fuer alle 14 aktiven Partner am 18.08.2026 einmalig befuellt (Opportunity Fields), danach progressiv aktualisieren, sobald ein Partner ohnehin bearbeitet wird.
 
-## Weekly Gap Analysis (seit 18.08.2026)
+## Partner-Wochenimpuls (v2.2, Testwoche ab 12.12.2026)
+
+Zweiter Durchlauf neben der Tages-Discovery. Ziel (kein Zwang): **mindestens ein Impuls-Vorschlag pro Active Partner und Woche**.
+
+**Rotation:** Die Active Partner werden alphabetisch nach Name in 5 Gruppen zu je 3 bis 4 Partnern geteilt (Gruppe 1 am Montag bis Gruppe 5 am Freitag, Wochentag nach UTC-Datum des Laufs). An Samstag und Sonntag gibt es keinen Wochenimpuls. Der Partnerstatus wird vor jedem Lauf neu geprueft (neue/ausgeschiedene Partner ordnen die Gruppen neu, kein Partner wird doppelt oder gar nicht bedient).
+
+**Ablauf je Partner des Tages:** (1) Pool = External Signals der letzten 35 Tage mit Signal Strength >= 50 (inkl. No Match) plus Level-B-Themen. (2) Stage B wie ueblich lesen (Profil, S&D, Meetings, Wissensdatenbank, Human Feedback Check). (3) Mit **gelockerter Fit-Stufe** (Stufe 2 oder 3) das beste Signal waehlen. (4) Ergebnis hoechstens MEETING oder INTERNAL, **nie CONTENT bei blosser Hypothese**; C2 gilt zusaetzlich.
+
+**Kennzeichnung (Pflicht):** `Why This Partner` beginnt mit "[Wochenimpuls: belegter Fit]", "[Wochenimpuls: aus Interesse abgeleitet]" oder "[Wochenimpuls: Hypothese]" (Zuordnung `Confidence` = Explicit / Strongly Inferred / Hypothesis). Anlage als Qualified Opportunity mit `Output-Klasse = Interessant`, `Opportunity Score` = tatsaechlicher Score (kann unter 65 liegen, nicht hochrechnen), `Risk / Open Question` beginnt mit "Wochenimpuls (gelockerte Fit-Stufe): ...".
+
+**Unveraendert:** Faktenpruefung, Quellenregeln, Human Feedback Check, `Do Not Pitch Notes`, Rejected Topics, C2, Already Known, aktueller Partnerzustand, Dedup gegen alle Opportunities des Partners (alle Status). **Partner ohne definierte Ziele** (S&D-Skelett) werden ueber Interessen, Meetings und Wissensdatenbank bedient und **nie als Ziel dargestellt**. Findet sich kein belastbares Signal, steht "kein Wochenimpuls fuer <Partner>: <Grund>" im Lauf-Protokoll; nichts wird erfunden.
+
+## Weekly Gap Analysis (seit 18.08.2026) — GEPLANT, aktuell nicht Teil des Laufs (seit 11.12.2026)
+
+*Entscheidung 11.12.2026: Diese Funktion wird nicht ausgefuehrt, bis der Signalzufluss stabil ist. Sie ist nur geplant. Die Felder `Unterrepraesentierte Opportunity Fields (30d)` und `Letzter Gap-Check` werden nicht gepflegt.* Die folgende Beschreibung bleibt als Konzept erhalten.
 
 Woechentlich (oder auf Zuruf): fuer jeden aktiven Partner pruefen, welche `Opportunity Fields` in den letzten 30 Tagen kaum/gar nicht durch External Signals bedient wurden (gefiltert auf `Partner Match Status IN (Potential Match, Matched - Opportunity Created)` mit diesem Partner). Ergebnis in `Unterrepraesentierte Opportunity Fields (30d)` + `Letzter Gap-Check` (Datum) festhalten. Die naechste Discovery erhoeht dann temporaer die Rechercheintensitaet in den entsprechenden **entpersonalisierten** Portfolio-Themen (z.B. "Talent & Player Development" statt "Suche News fuer Partner X zu Nachwuchs") — nie mit Partnerbezug in der Suchanfrage selbst.
 
@@ -476,7 +502,9 @@ Woechentlich (oder auf Zuruf): fuer jeden aktiven Partner pruefen, welche `Oppor
 
 Gewichte die Recherche anhand: aktuellem externem Momentum (Signal Strength Scores der letzten Tage), Qualitaet bisheriger Signale pro Radar, unterrepraesentierten Opportunity Fields (siehe oben), saisonalen Sportereignissen, neuen Studien/Reports. **Pflicht-Gegengewicht:** mindestens 2 von 8 Radaren pro Lauf bleiben bewusst ungewichtet/explorativ (rotierend), unabhaengig von bisherigen Trefferquoten — sonst entsteht eine Filter Bubble, die nur noch das findet, was bisher funktioniert hat.
 
-## Partner Matching Priority (seit 18.08.2026)
+## Partner Matching Priority (seit 18.08.2026) — GEPLANT, aktuell nicht Teil des Laufs (seit 11.12.2026)
+
+*Entscheidung 11.12.2026: nicht ausgefuehrt, bis der Signalzufluss stabil ist (Datengrundlage fehlt ohnehin: `Aktuelle Prioritaeten (Ranking)` und `Naechstes Meeting` sind nicht gepflegt). Nur geplant.*
 
 Nicht jeder Partner braucht taeglich identische Matching-Tiefe. Prioritaet ergibt sich aus bereits vorhandenen Feldern: `Aktuelle Prioritaeten (Ranking)`, `Current Situation` (z.B. Sportlicher Erfolg, Medienphase, Jobsuche erhoehen Prioritaet), `Naechstes Meeting` (bevorstehendes Gespraech erhoeht Prioritaet), `Letztes Profil-Update`. **Wichtig: hoehere Prioritaet bedeutet tieferes/haeufigeres Matching, NIEMALS niedrigere Scoring-Schwellen.**
 
@@ -489,6 +517,30 @@ Keine eigene Tabelle — alle Rohdaten existieren bereits als Felder auf Externa
 Feld `MVPeople Feedback` auf Qualified Opportunities (Select: Strong / Interesting / Not Relevant / Too Generic / Too Constructed / Already Known / Wrong Partner / Wrong Timing / Need More Partner Knowledge) wird von MVPeople manuell gesetzt, analog zu `Status`. Fliesst als Kontext in kuenftige Laeufe ein (z.B. "bei diesem Partner wurde zuletzt ein Analogical Match als 'Too Constructed' abgelehnt — bei aehnlichen Faellen besonders streng pruefen"), **niemals** als Optimierung auf bereits erfolgreiche Muster — sonst verengt sich die Discovery genau auf das Gegenteil von Punkt "Filter Bubble verhindern" oben.
 
 Eine eigene "Actions"-DB gibt es bewusst (noch) nicht — Next Best Action + Owner + Status auf der Opportunity selbst reichen aktuell fuer den Workflow.
+
+## Routing in die gemeinsame Eingangs-Datenbank 📥 Impulse (v2.2, Karten)
+
+Ziel: Signale, die nicht in Qualified Opportunities gehoeren (Content-, Meeting- und Wissensimpulse bleiben dort), als Karte an die Teams geben. Data Source: `collection://4338a360-3dd4-81d9-b953-000b92be2d6e` (Michaels privater Bereich). **Vorab durch Michael am 11.12.2026 freigegeben:** Karten werden im Cloud-Lauf ohne Rueckfrage angelegt, **hoechstens 10 pro Lauf**, `Entscheidung = Offen`, **kein To-Do, keine Verteilung, keine Kontaktaufnahme** ohne Michaels Freigabe.
+
+**Zuordnung:**
+- Marken-Signal mit Bezug zu Radar-Marken oder Collabs-Seiten: `Bereich` = Partnership / Marken, `Impuls-Art` = Marken-Chance, `Vorgeschlagenes Ziel` = Marke fuer Partner.
+- Medien- oder Podcast-Signal: `Bereich` = PR, `Impuls-Art` = PR-Chance, `Vorgeschlagenes Ziel` = PR-Aktivierung (oder Event / Podcast).
+- Personen-Signal (Kandidat fuer die Akquise): `Bereich` = Akquise, `Impuls-Art` = Akquise-Kandidat.
+- Event-Signal: `Bereich` = Sonstiges, `Impuls-Art` = Sonstige Idee, `Vorgeschlagenes Ziel` = Event / Podcast (Annahme, bis Michael anders entscheidet; Events pflegt zusaetzlich der Skill `event-scan`).
+
+**Felder je Karte:** `Person` (Titel: Person oder Firma), `Firma`, `Position` (falls belegt), `Für wen` (nur vorhandene Optionen; passt kein Partner zu den Optionen, `MVPeople (Agentur)` und den Partnernamen in `Bezug zu Ziel oder Interesse`), `Warum relevant`, `Bezug zu Ziel oder Interesse` (belegt mit Quelle; Hypothese kennzeichnen), `Quell-Eintrag` (URL der External-Signals- oder Opportunity-Seite), `Vorgeschlagen am` (heute), `Quelle` = Eigene Idee, `Notiz` (Quelle und Datum des externen Signals). **Keine neuen Select-Optionen anlegen.** Der Agent schreibt nie in `Entscheidung` (ausser dem Default Offen), `Ablehnungsgrund`, `Ablage (final)`, `Verknüpftes To-Do`, `Redeem-Status`.
+
+**Dedup:** Vor jeder Karte pruefen, ob eine Karte mit gleicher Person/Firma und gleicher `Impuls-Art` bereits existiert (alle Entscheidungen, auch Abgelehnt); dann keine neue Karte. Zaehlung der Karten im Lauf-Protokoll.
+
+## Lauf-Protokoll "Radar Protokoll" (v2.2, Pflicht am Ende jedes Laufs)
+
+Ein Eintrag pro Lauf, auch bei 0 Signalen und 0 Opportunities (ein fehlender Eintrag gilt als nicht gelaufener Lauf, der Heartbeat prueft ihn). Notion-Seite "Radar Protokoll" (Page-ID `4338a3603dd481d18b6bc1a4d7ab0a43`, unter "Daily check in - Opportunities"). Pro Lauf **eine Unterseite** mit dem Titel `Lauf JJJJ-MM-TT` (UTC-Datum), Inhalt:
+- Datum, Startzeit und Endzeit (UTC; Start zu Laufbeginn per `date -u` merken), Dauer in Minuten
+- Anzahl geprueften Kandidaten, neu angelegte Signale, Dubletten, Verworfene (mit Grund), Stoppgruende
+- Anzahl Qualified Opportunities, Interessant, Wochenimpulse (mit Partnern), Karten in 📥 Impulse
+- Fehler (z.B. Notion-/Websuche-Fehler; leer, wenn keine) und nicht erreichbare Quellen
+- Check-in-Text (wie ausgegeben)
+Vor dem Anlegen pruefen, ob fuer das heutige Datum schon eine Unterseite existiert (dann ergaenzen, nicht doppelt anlegen).
 
 ## Manuelle Freigabe bleibt zwingend
 
@@ -549,6 +601,17 @@ Next Best Action: [z.B. "im naechsten Gespraech als Wissens-Update mitteilen"]
 What Changed: [...] / Warum die Verbindung noch unklar ist: [...]
 Partner Question: [...]
 ```
+
+🔎 INTERESSANT – [Partner] (Score 65-79, v2.2)
+What Changed: [...] / Why This Partner: [...]
+Empfehlung: MEETING oder INTERNAL · Quelle: [Quelle] · [Datum]
+
+🗓 WOCHENIMPULS – [Partner] [Kennzeichnung: belegter Fit / aus Interesse abgeleitet / Hypothese]
+What Changed: [...] / Warum dieser Partner: [...] / Empfehlung: MEETING oder INTERNAL
+
+📥 Karten in Impulse: [Anzahl, je Zeile Person/Firma · Impuls-Art]
+
+Am Ende des Check-ins steht eine Zeile mit Zahlen: geprueften Kandidaten, neue Signale, Qualified, Interessant, Wochenimpulse, Karten.
 
 External Signals ohne Match (No Match) bleiben im System-Layer und tauchen im Check-in nicht auf. Wenn nichts Starkes gefunden wurde: **"Heute keine Opportunities mit ausreichender Qualitaet."** Das ist ein explizit erwuenschtes, valides Ergebnis — niemals eine schwache Opportunity nur erzeugen, um Output zu liefern.
 
