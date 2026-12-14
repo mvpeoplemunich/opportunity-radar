@@ -430,7 +430,7 @@ Fuenf moegliche Ergebnisse pro Signal/Trend × Partner (seit v2.2 zusaetzlich di
 
 Nur ACT NOW / STRATEGIC / KNOWLEDGE-ADVISORY / ASK PARTNER sowie (seit v2.2) `Interessant` (Score ab 65 bei verfehlten Qualified-Bedingungen, siehe Scoring) erzeugen eine Seite in Qualified Opportunities. NO ACTION bleibt nur als `Partner Match Status` auf dem Signal dokumentiert, keine eigene Seite.
 
-**Verhaeltnis zum bisherigen Scoring:** der numerische `Opportunity Score` (0-100) und die Gates (Partner Fit ≥20/30, Differentiation ≥12/20) bleiben als unterstuetzende Priorisierung/Dringlichkeit erhalten, sind aber (fuer die Klassifikation) **nicht mehr der primaere Gatekeeper** — das ist jetzt die Output-Klassifikation selbst, die den Standalone Idea Test und Unique Partner Contribution Test bereits strukturell einschliesst.
+**Verhaeltnis zum bisherigen Scoring:** der numerische `Opportunity Score` (0-100) und die Gates (Partner Fit ≥20/30, Differentiation ≥12/20) bleiben als unterstuetzende Priorisierung/Dringlichkeit erhalten, sind aber (fuer die Klassifikation) **nicht mehr der primaere Gatekeeper** — das ist jetzt die Output-Klassifikation selbst, die den Standalone Idea Test und Unique Partner Contribution Test bereits strukturell einschliesst. **Ob eine Seite als Qualified Opportunity entsteht, entscheiden aber verbindlich die drei harten Bedingungen (Partner Fit >= 20, Differentiation >= 12, Gesamtscore >= 80); eine Qualified mit Fit unter 20 ist nicht zulaessig (siehe Scoring, Klasse `Interessant`).**
 
 ## Opportunity Deduplication (Pflicht, seit 20.08.2026)
 
